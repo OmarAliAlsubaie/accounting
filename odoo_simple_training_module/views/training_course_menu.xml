@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="action_training_course" model="ir.actions.act_window">
+    <field name="name">Training Courses</field>
+    <field name="res_model">training.course</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+
+  <menuitem id="menu_training_root" name="Training" sequence="10"/>
+  <menuitem id="menu_training_courses" name="Courses" parent="menu_training_root" action="action_training_course"/>
+</odoo>
